@@ -1,8 +1,0 @@
-{
-  "name": "trial-cypress",
-  "version": "1.0.0",
-  "private": true,
-  "devDependencies": {
-    "cypress": "^16.4.0"
-  }
-}
